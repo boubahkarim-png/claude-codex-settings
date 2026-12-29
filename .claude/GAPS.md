@@ -29,6 +29,8 @@ Baseline: fcakyon/claude-codex-settings (forked to boubahkarim-png/claude-codex-
 | env: proxy 3128, FLARESOLVERR_URL | Existing | Cloudflare bypass |
 | env: NO_PROXY list | Existing | Direct access to local services |
 | env: credential deny list (GH_TOKEN, GITHUB_TOKEN, ANTHROPIC_AUTH_TOKEN) | Existing | Credential protection |
+| Paseo hooks / MCP (mcp__paseo__*) | Existing ~/.claude/settings.json | Paseo integration (agents, workspaces, terminals) |
+| NIM keys / model-routing env | Existing ~/.claude/settings.json | fcc NIM chain keys sourced via credential-get at runtime |
 
 ## What must NOT be migrated
 
