@@ -1,0 +1,828 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8090",
+    "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP": "1000",
+    "hub_base_url": "http://127.0.0.1:8091",
+    "hub_port": "8091",
+    "hub_dedup_check": true,
+    "hub_validation_required": true,
+    "ANTHROPIC_API_KEY": "test",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "anthropic/nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "anthropic/nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "anthropic/nvidia_nim/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "anthropic/nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "CLAUDE_CODE_EFFORT_LEVEL": "high",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1000000",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "anthropic/nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b",
+    "CLAUDE_CODE_MAX_RETRIES": "3",
+    "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1",
+    "HTTP_PROXY": "http://127.0.0.1:3128/",
+    "HTTPS_PROXY": "http://127.0.0.1:3128/",
+    "NO_PROXY": "localhost,127.0.0.1,.gocontrole.com,.fcc,.paseo,.nim-pool,.cloudflare.com,.discord.com,.huggingface.co,.shopify.com,.github.com,.telegram.org,.api.upwork.com,www.upwork.com,.api.npmjs.org,.api.github.com",
+    "FLARESOLVERR_URL": "http://127.0.0.1:8191/v1",
+    "FLARESOLVERR_PROXY": "socks5h://127.0.0.1:7928",
+    "HTTPS_PROXY_SOCKS": "socks5h://127.0.0.1:7928",
+    "BLOCKED_DOMAINS": "www.upwork.com,www.npmjs.com,www.g2.com,www.reddit.com,www.medium.com,site.api.espn.com,www.bayt.com,api.pinger.com,lite.duckduckgo.com",
+    "VPS_PROXY_ENABLE": "1"
+  },
+  "permissions": {
+    "blockWritesOutsideWorkingDirectories": false,
+    "allow": [
+      "Edit",
+      "Read",
+      "Write",
+      "WebFetch",
+      "WebSearch",
+      "Bash(git *)",
+      "Bash(gh api repos/boubahkarim-png/*)",
+      "Bash(gh auth status)",
+      "Bash(rtk *)",
+      "Bash(ls *)",
+      "Bash(free *)",
+      "Bash(df *)",
+      "Bash(ps *)",
+      "Bash(date *)",
+      "Bash(uname *)",
+      "Bash(which *)",
+      "Bash(command -v *)",
+      "Bash(grep *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(find *)",
+      "Bash(echo *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(diff *)",
+      "Bash(sed -n *)",
+      "Bash(jq *)",
+      "Bash(python3 *)",
+      "Bash(du *)",
+      "Bash(stat *)",
+      "Bash(file *)",
+      "Bash(crontab -l)",
+      "Bash(env)",
+      "Skill",
+      "Agent",
+      "mcp__paseo__*",
+      "Bash(docker ps)",
+      "Bash(docker ps *)",
+      "Bash(docker logs *)",
+      "Bash(docker inspect *)",
+      "Bash(docker stats *)",
+      "Bash(docker compose ps)",
+      "Bash(docker compose ps *)",
+      "Bash(docker compose logs *)",
+      "Bash(systemctl status *)",
+      "Bash(systemctl is-active *)",
+      "Bash(systemctl is-enabled *)",
+      "Bash(journalctl -u *)",
+      "Bash(journalctl -n *)",
+      "Bash(journalctl -b)",
+      "Bash(journalctl --since *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(pip *)",
+      "Bash(pip3 *)",
+      "Bash(uv *)",
+      "Bash(uvx *)",
+      "Bash(pnpm *)",
+      "Bash(yarn *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git fetch *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)",
+      "Bash(git branch *)",
+      "Bash(git merge *)",
+      "Bash(git rebase *)",
+      "Bash(git reset *)",
+      "Bash(git stash *)",
+      "Bash(git remote *)",
+      "Bash(gh api *)",
+      "Bash(gh pr *)",
+      "Bash(gh issue *)",
+      "Bash(gh repo *)",
+      "Bash(gh workflow *)",
+      "Bash(gh release *)",
+      "Bash(gh gist *)",
+      "Bash(docker exec *)",
+      "Bash(docker cp *)",
+      "Bash(docker build *)",
+      "Bash(docker compose exec *)",
+      "Bash(docker compose up *)",
+      "Bash(docker compose build *)",
+      "Bash(docker compose restart *)",
+      "Bash(systemctl restart *)",
+      "Bash(systemctl reload *)",
+      "Bash(systemctl enable *)",
+      "Bash(systemctl disable *)",
+      "Bash(systemctl daemon-reload *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(rm *)",
+      "Bash(chmod *)",
+      "Bash(chown *)",
+      "Bash(touch *)",
+      "Bash(ln *)",
+      "Bash(tee *)",
+      "Bash(truncate *)",
+      "Bash(tar *)",
+      "Bash(unzip *)",
+      "Bash(zip *)",
+      "Bash(gzip *)",
+      "Bash(gunzip *)",
+      "Bash(base64 *)",
+      "Bash(xz *)",
+      "Bash(awk *)",
+      "Bash(tr *)",
+      "Bash(cut *)",
+      "Bash(paste *)",
+      "Bash(xargs *)",
+      "Bash(column *)",
+      "Bash(split *)",
+      "Bash(ss *)",
+      "Bash(lsof *)",
+      "Bash(netstat *)",
+      "Bash(hostname *)",
+      "Bash(id *)",
+      "Bash(pwd *)",
+      "Bash(realpath *)",
+      "Bash(readlink *)",
+      "Bash(md5sum *)",
+      "Bash(sha256sum *)",
+      "Bash(nproc *)",
+      "Bash(lscpu *)",
+      "Bash(printenv *)",
+      "Bash(set *)",
+      "Bash(unset *)",
+      "Bash(source *)",
+      "Bash(export *)",
+      "Bash(alias *)",
+      "Bash(history *)",
+      "Bash(ping *)",
+      "Bash(dig *)",
+      "Bash(host *)",
+      "Bash(nslookup *)",
+      "Bash(traceroute *)",
+      "Bash(mtr *)",
+      "Bash(nc *)",
+      "Bash(mysql *)",
+      "Bash(psql *)",
+      "Bash(aws *)",
+      "Bash(wrangler *)",
+      "Bash(gitleaks *)",
+      "Bash(pdftotext *)",
+      "Bash(agent-reach *)",
+      "Bash(paseo *)",
+      "Bash(ssh *)",
+      "Bash(scp *)",
+      "Bash(rsync *)",
+      "Bash(sudo mkdir *)",
+      "Bash(sudo cp *)",
+      "Bash(sudo install *)",
+      "Bash(sudo tee *)",
+      "Bash(sudo chown *)",
+      "Bash(sudo chmod *)",
+      "Bash(sudo systemctl reload *)",
+      "Bash(sudo systemctl restart *)"
+    ],
+    "deny": [
+      "Edit(//home/ubuntu/.fcc/.env)",
+      "Edit(//home/ubuntu/.fcc_password)",
+      "Edit(//home/ubuntu/.fcc2home/.fcc/.env)",
+      "Bash(systemctl restart caddy*)",
+      "Bash(systemctl stop caddy*)",
+      "Bash(docker compose down*)",
+      "Bash(docker compose down --rm*)",
+      "Bash(docker stop mynxdialer*)",
+      "Bash(docker kill mynxdialer*)",
+      "Bash(docker rm mynxdialer*)",
+      "Bash(docker stop nim-pool*)",
+      "Bash(docker kill nim-pool*)",
+      "Bash(rm -rf /home/ubuntu/.fcc/.env)",
+      "Bash(rm -rf /home/ubuntu/.fcc_password)",
+      "Bash(rm -rf /home/ubuntu/.claude/settings.json*)",
+      "Bash(rm -rf /home/ubuntu/.ssh*)",
+      "Bash(sudo docker compose down*)",
+      "Bash(sudo docker stop mynxdialer*)",
+      "Bash(sudo docker kill mynxdialer*)",
+      "Bash(sudo docker rm mynxdialer*)",
+      "Bash(sudo systemctl restart caddy*)",
+      "Bash(sudo systemctl stop caddy*)",
+      "Bash(sudo rm -rf /home/ubuntu/.fcc/.env)",
+      "Bash(sudo rm -rf /home/ubuntu/.fcc_password)",
+      "Bash(sudo rm -rf /home/ubuntu/.claude/settings.json*)",
+      "Bash(sudo rm -rf /home/ubuntu/.ssh*)"
+    ],
+    "ask": [
+      "Edit(//home/ubuntu/.claude/settings.json)"
+    ]
+  },
+  "model": "opus",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '%s\\n' \"TIME AWARENESS: it is now $(date -u '+%Y-%m-%d %H:%M') UTC ($(TZ=Europe/Paris date '+%H:%M') Paris). If earlier context in this conversation carries an older timestamp, compute how much time has passed and treat remembered state (services, ports, DNS, model availability, health-check results) as potentially STALE \u2014 re-verify live before acting.\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "printf '%s\\n' \"SKILL REMINDER: the ops/library skills are hidden by design \u2014 when the task involves secrets/tokens/credentials, VPS diagnostics, Cloudflare/security, firewall, log analysis, Buffer queue, dialer test calls, Muse, or social platforms (FB/IG/X/YouTube), ls ~/.claude/skills/ and READ the matching SKILL.md before improvising (CLAUDE.md auto-use rule). Most-missed lately: secrets-management, resource-monitor, cloudflare-security, firewall-review, log-analysis, buffer-refill.\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/task-observer-session-start.sh",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/superpowers-session-start.sh",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/load-agent-tool-registry.sh",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/session-start-project-diag.sh"
+          },
+          {
+            "type": "command",
+            "command": "python3 /opt/vps-proxy/proxy_client.py --install-env",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "python3 /opt/vps-proxy/proxy_client.py --wrap-requests",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "rtk hook claude"
+          }
+        ]
+      },
+      {
+        "matcher": "Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/hooks/muse-auto-invoke.py"
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task|Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/checkpoint-gate.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/settings-guard.sh",
+            "onFailure": "block"
+          }
+        ]
+      },
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/read-guard.sh",
+            "onFailure": "block"
+          }
+        ]
+      },
+      {
+        "matcher": "WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/websearch-query-guard.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/ask-user-question-guard.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/sensitive-data-gate.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/protocol-gate.py",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/verification-tool-guard.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/task-observer-hook.py"
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|WebFetch|WebSearch|Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/skill-gate.py",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/profile-gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/skill-autouse.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/hooks/muse-auto-invoke.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude UserPromptSubmit; fi",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude UserPromptSubmit; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Agent|Task|Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/deliverable-flush.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/session-end-flush.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude Stop; fi",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/session-end-project-diag.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/skill-usage-verify.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/projects/claude-code-optimizations/scripts/hooks/session-end-flush.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude StopFailure; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude SessionEnd; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PASEO_TERMINAL_ID\" ]; then \"${PASEO_HOOK_CLI:-paseo}\" hooks claude Notification; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "ConfigChange": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/config-change-guard.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreModelSwitch": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ubuntu/.claude/hooks/pre-model-switch-guard.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "/home/ubuntu/.claude/statusline.sh"
+  },
+  "enabledPlugins": {
+    "superpowers@superpowers-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "superpowers-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "sandbox": {
+    "enabled": false,
+    "failIfUnavailable": true,
+    "network": {
+      "allowedDomains": [
+        "127.0.0.1:8083",
+        "127.0.0.1:8084",
+        "127.0.0.1:8090",
+        "127.0.0.1:9100",
+        "127.0.0.1:2019",
+        "127.0.0.1:8765",
+        "localhost:8083",
+        "localhost:8084",
+        "localhost:8090",
+        "localhost:9100",
+        "localhost:2019",
+        "localhost:8765",
+        "69.197.134.184:22",
+        "github.com",
+        "api.github.com",
+        "objects.githubusercontent.com",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "registry.npmjs.org",
+        "archive.ubuntu.com",
+        "security.ubuntu.com",
+        "api.cloudflare.com",
+        "pages.cloudflare.com",
+        "*.pages.dev",
+        "integrate.api.nvidia.com",
+        "*.nvidia.com",
+        "facebook.com",
+        "www.facebook.com",
+        "m.facebook.com",
+        "instagram.com",
+        "www.instagram.com",
+        "x.com",
+        "twitter.com",
+        "check-host.net",
+        "docs.anthropic.com",
+        "api.slack.com",
+        "slack.com",
+        "api.notion.com",
+        "notion.so",
+        "api.openai.com",
+        "api.anthropic.com",
+        "api.perplexity.ai",
+        "api.groq.com",
+        "integrate.api.nvidia.com",
+        "api.deepseek.com",
+        "api.cohere.com",
+        "api.together.xyz",
+        "api.replicate.com",
+        "huggingface.co",
+        "api.huggingface.co",
+        "code.claude.com",
+        "api.claude.com",
+        "stats.claude.com",
+        "console.anthropic.com",
+        "api.resend.com",
+        "api.sendgrid.com",
+        "api.twilio.com",
+        "api.telegram.org",
+        "graph.facebook.com",
+        "api.instagram.com",
+        "api.twitter.com"
+      ]
+    },
+    "credentials": {
+      "envVars": [
+        {
+          "name": "GH_TOKEN",
+          "mode": "deny"
+        },
+        {
+          "name": "GITHUB_TOKEN",
+          "mode": "deny"
+        },
+        {
+          "name": "ANTHROPIC_AUTH_TOKEN",
+          "mode": "deny"
+        }
+      ]
+    },
+    "excludedCommands": [
+      "ssh *",
+      "rtk ssh *",
+      "scp *",
+      "rtk scp *",
+      "rsync *",
+      "rtk rsync *",
+      "git push *",
+      "rtk git push *",
+      "gh api *",
+      "rtk gh api *",
+      "systemctl *",
+      "rtk systemctl *",
+      "curl *127.0.0.1*",
+      "curl *localhost*",
+      "curl *127.0.0.1:8083*",
+      "curl *127.0.0.1:8084*",
+      "curl *127.0.0.1:8090*",
+      "curl *127.0.0.1:9100*",
+      "curl *127.0.0.1:2019*",
+      "curl *127.0.0.1:8765*",
+      "curl *localhost:8083*",
+      "curl *localhost:8084*",
+      "curl *localhost:8090*",
+      "curl *localhost:9100*",
+      "curl *localhost:2019*",
+      "curl *localhost:8765*",
+      "curl *code.claude.com*",
+      "curl *api.claude.com*",
+      "curl *stats.claude.com*",
+      "curl *console.anthropic.com*",
+      "curl *api.resend.com*",
+      "curl *api.sendgrid.com*",
+      "curl *api.twilio.com*",
+      "curl *api.telegram.org*",
+      "curl *graph.facebook.com*",
+      "curl *api.instagram.com*",
+      "curl *api.twitter.com*",
+      "curl *api.cloudflare.com*",
+      "curl *api.github.com*",
+      "curl *objects.githubusercontent.com*",
+      "curl *integrate.api.nvidia.com*",
+      "curl *api.groq.com*",
+      "curl *api.openai.com*",
+      "curl *api.anthropic.com*",
+      "curl *api.perplexity.ai*",
+      "curl *api.deepseek.com*",
+      "curl *api.cohere.com*",
+      "curl *api.together.xyz*",
+      "curl *api.replicate.com*",
+      "curl *huggingface.co*",
+      "curl *api.huggingface.co*",
+      "rtk curl *127.0.0.1*",
+      "rtk curl *localhost*",
+      "rtk curl *localhost:8083*",
+      "rtk curl *localhost:8084*",
+      "rtk curl *localhost:8090*",
+      "rtk curl *localhost:9100*",
+      "rtk curl *localhost:2019*",
+      "rtk curl *localhost:8765*",
+      "rtk curl *code.claude.com*",
+      "rtk curl *api.claude.com*",
+      "rtk curl *api.groq.com*",
+      "rtk curl *api.openai.com*",
+      "rtk curl *api.anthropic.com*",
+      "rtk curl *api.perplexity.ai*",
+      "rtk curl *api.deepseek.com*",
+      "rtk curl *api.cohere.com*",
+      "rtk curl *api.together.xyz*",
+      "rtk curl *api.replicate.com*",
+      "rtk curl *huggingface.co*",
+      "rtk curl *api.huggingface.co*",
+      "docker *",
+      "rtk docker *",
+      "journalctl *",
+      "rtk journalctl *",
+      "ss *",
+      "netstat *",
+      "lsof *",
+      "nc *",
+      "ps *",
+      "free *",
+      "df *",
+      "top *",
+      "htop *",
+      "ip *",
+      "ping *",
+      "dig *",
+      "host *",
+      "nslookup *",
+      "traceroute *",
+      "mtr *",
+      "ls *",
+      "cat *",
+      "head *",
+      "tail *",
+      "wc *",
+      "grep *",
+      "find *",
+      "stat *",
+      "file *",
+      "which *",
+      "command *",
+      "uname *",
+      "date *",
+      "id *",
+      "pwd *",
+      "whoami *",
+      "env *",
+      "echo *",
+      "sort *",
+      "uniq *",
+      "awk *",
+      "sed *",
+      "cut *",
+      "paste *",
+      "tr *",
+      "xargs *",
+      "tee *",
+      "basename *",
+      "dirname *",
+      "readlink *",
+      "realpath *"
+    ],
+    "filesystem": {
+      "disabled": true,
+      "allowWrite": [
+        "~/.local/share/rtk",
+        "~/.claude/skill-observations",
+        "~/.claude/issues",
+        "/tmp",
+        "~/.claude/skill-updates",
+        "~/.claude/plans",
+        "/home/ubuntu/projects/",
+        "/home/ubuntu/projects/*/.git/",
+        "/home/ubuntu/.config",
+        "/var/www",
+        "/etc/caddy",
+        "/etc/systemd/system",
+        "/home/ubuntu/.fcc",
+        "/home/ubuntu/.fcc2home",
+        "/home/ubuntu/.paseo"
+      ]
+    }
+  },
+  "autoCompactWindow": 500000,
+  "theme": "auto",
+  "precomputeCompactionEnabled": true,
+  "autoScrollEnabled": true,
+  "idleCompaction": true,
+  "promptCacheTtl": "1h",
+  "subagentPromptCacheTtl": "60m",
+  "showThinkingSummaries": true,
+  "showClearContextOnPlanAccept": true,
+  "syntaxHighlightingDisabled": false,
+  "verbose": false,
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "autoMode": true
+}
